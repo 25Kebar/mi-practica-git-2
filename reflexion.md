@@ -48,6 +48,8 @@ Lo más difícil de la actividad fue modificar el archivo de GitHub y traer los 
 
 También fue necesario comprender cómo Git maneja los cambios realizados por diferentes usuarios y cómo solucionar los conflictos cuando dos personas modifican las mismas líneas de un archivo.
 
+
+
 ### ¿Qué comando crees que usarás más en tu día a día y por qué?
 
 ### R/ta:
@@ -55,3 +57,9 @@ También fue necesario comprender cómo Git maneja los cambios realizados por di
 El comando `git status`, debido a que me permite conocer la información de los archivos, sus modificaciones, los archivos nuevos y los archivos que han sido agregados al área de preparación, entre otros aspectos.
 
 Otro comando que me parece muy útil es `git clone`, debido a que permite clonar repositorios y archivos para poder trabajar con ellos de manera local y mejorar la productividad en los proyectos.
+
+## ¿Cómo funciona el comando git add -p y porque es útil?
+
+### R/ta:
+
+El comando `git add -p` nos brinda la posibilidad de seleccionar de forma interactiva fragmentos del codigo que nosotros hemos elaborado a traves de un archivo. En lugar de añadir un archivo entero con todos los cambios que hayas hecho, este comando te permite examinar los cambios línea por línea o bloque por bloque para decidir cuáles quieres incluir en el próximo commit y cuáles no.
